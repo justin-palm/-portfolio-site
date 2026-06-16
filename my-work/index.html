@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Work — Justin Palm</title>
+  <link rel="stylesheet" href="/shared/styles.css" />
+
+  <style>
+.page {
+  padding: 20px 32px 60px;
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.work-section {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.work-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.work-card {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: #0f172a;
+}
+
+.work-card-image {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  display: block;
+  border-radius: 18px;
+  border: 1px solid rgba(15,23,42,0.08);
+  background: #f4f4f4;
+}
+
+.work-card-title {
+  margin: 12px 0 4px;
+  font-size: 1rem;
+  font-weight: 800;
+}
+
+.work-card-meta {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.work-card:hover .work-card-image {
+  opacity: 0.9;
+}
+
+@media (max-width: 760px) {
+  .work-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+  <div class="site-header">
+      <div class="site-title">JUSTIN PALM</div>
+      <nav class="top-nav" aria-label="Primary navigation">
+        <div class="top-nav-row">
+          <a href="/" data-nav="home">Home</a>
+          <a href="/my-work/" data-nav="work" class="active">My Work</a>
+          <a href="/poems/" data-nav="resume">Resume</a>
+        </div>
+        <div class="top-nav-row">
+          <a href="/testimonials/" data-nav="testimonials">Testimonials</a>
+          <a href="/about/" data-nav="about">About</a>
+         <a href="/contact/" data-nav="contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+
+  <main class="page">
+
+  <section class="work-section">
+    
+
+    <div class="work-grid">
+
+ <a href="/work/content-design/" class="work-card">
+       <img src="/my-work/images/content-design.jpg" class="work-card-image" />
+        <div class="work-card-title">Content design</div>
+        <div class="work-card-meta">UX writing, user flows, 0-1 builds</div>
+      </a>
+      
+<a href="/work/technical-writing/" class="work-card">
+        <img src="/my-work/images/1-technical-writing.jpg" class="work-card-image" />
+        <div class="work-card-title">Technical writing</div>
+        <div class="work-card-meta">Help docs, integration guides, etc.</div>
+      </a>
+
+<a href="/work/selected-writing/" class="work-card">
+       <img src="/my-work/images/spark.jpg" class="work-card-image" />
+        <div class="work-card-title">AI & conversation design</div>
+        <div class="work-card-meta">Chatbots and conversational UX</div>
+      </a>
+
+<a href="/work/marketing-content/" class="work-card">
+        <img src="/my-work/images/naming.jpg" class="work-card-image" />
+        <div class="work-card-title">Naming & marketing</div>
+        <div class="work-card-meta">Naming, branding, marketing material</div>
+      </a>
+     
+      <a href="/work/content-systems/" class="work-card">
+    <img src="/my-work/images/content-writing.jpg" class="work-card-image" />
+        <div class="work-card-title">Content writing</div>
+        <div class="work-card-meta">Articles, ads, video scripts</div>
+      </a>
+
+          <a href="/work/leadership-culture/" class="work-card">
+        <img src="/my-work/images/leadership.jpg" class="work-card-image" />
+        <div class="work-card-title">Leadership & culture</div>
+        <div class="work-card-meta">Mentoring, teaching, building culture</div>
+      </a>
+
+    </div>
+
+  </section>
+
+</main>
+
+</body>
+</html>

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Technical Writing — Justin Palm</title>
+  <link rel="stylesheet" href="/shared/styles.css" />
+
+  <style>
+.page {
+  padding: 24px 32px 60px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.section-header {
+  max-width: 640px;
+  margin: 0 auto 28px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 1.4rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.section-sub {
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+.case-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.case-card {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 16px;
+  text-decoration: none;
+  color: #0f172a;
+  border: 1px solid rgba(15,23,42,0.08);
+  border-radius: 16px;
+  padding: 14px;
+  background: #fff;
+}
+
+.case-image {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 12px;
+  background: #f4f4f4;
+}
+
+.case-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.case-title {
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.case-meta {
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+
+
+.case-desc {
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.case-card:hover {
+  border-color: rgba(15,23,42,0.2);
+}
+
+@media (max-width: 640px) {
+  .case-card {
+    grid-template-columns: 1fr;
+  }
+
+  .case-image {
+    height: 160px;
+  }
+}
+</style>
+</head>
+<body>
+
+  <div class="site-header">
+      <div class="site-title">JUSTIN PALM</div>
+      <nav class="top-nav" aria-label="Primary navigation">
+        <div class="top-nav-row">
+          <a href="/" data-nav="home">Home</a>
+          <a href="/my-work/" data-nav="work" class="active">My Work</a>
+          <a href="/poems/" data-nav="resume">Resume</a>
+        </div>
+        <div class="top-nav-row">
+          <a href="/testimonials/" data-nav="testimonials">Testimonials</a>
+          <a href="/about/" data-nav="about">About</a>
+         <a href="/contact/" data-nav="contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+
+  <main class="page">
+
+    <div class="section-header">
+      <div class="section-title">Technical writing</div>
+      <div class="section-sub">Help docs, integration guides, etc.</div>
+    </div>
+
+    <div class="case-list">
+
+      <a href="#" class="case-card">
+        <img src="images/dev-docs.jpg" class="case-image" />
+        <div class="case-content">
+          <div class="case-title">Updating Meta’s developer docs for new AI ad product</div>
+          <div class="case-meta">Meta • 2022</div>
+          <div class="case-desc">Rewrote developer documentation on Facebook’s Business Help Center and Meta’s Developer Docs sites for updated AI ad product integration.</div>
+        </div>
+      </a>
+
+      <a href="#" class="case-card">
+        <img src="images/leadsbridge.jpg" class="case-image" />
+        <div class="case-content">
+          <div class="case-title">Adding a new third-party integration (LeadsBridge) to Facebook AI ad product</div>
+          <div class="case-meta">Meta • 2022</div>
+                    <div class="case-desc">Wrote documentation and marketing materials for new third-party integration</div>
+        </div>
+      </a>
+
+      <a href="#" class="case-card">
+        <img src="images/tinypulse.jpg" class="case-image" />
+        <div class="case-content">
+          <div class="case-title">Updating TinyPulse help center documentation</div>
+          <div class="case-meta">WebMD Health Services • 2025</div>
+          <div class="case-desc">After a number of UI and UX updates to the TinyPulse platform, the help center documentation was out of date.</div>
+        </div>
+      </a>
+
+    </div>
+
+  </main>
+
+</body>
+</html>

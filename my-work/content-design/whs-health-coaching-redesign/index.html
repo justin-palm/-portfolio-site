@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Redesigning the entire health coaching experience — Justin Palm</title>
+  <link rel="stylesheet" href="/shared/styles.css" />
+
+  <style>
+.page {
+  padding: 0 48px 72px;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.back-link {
+  margin-top: 36px;
+  margin-left: auto;
+  margin-right: auto;
+  display: inline-block;
+  margin-bottom: 42px;
+  font-size: 0.85rem;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.back-link:hover {
+  color: #0f172a;
+}
+
+.hero-image {
+  width: 100%;
+  max-width: 1100px;
+  height: auto;
+  max-height: 520px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 48px;
+  border-radius: 14px;
+  border: 1px solid rgba(15,23,42,0.08);
+  box-shadow: 0 18px 50px rgba(15,23,42,0.12);
+  background: #f8fafc;
+}
+
+.section-heading {
+  max-width: 920px;
+  margin: 56px auto 28px;
+  padding: 26px 32px;
+  background: #0f172a;
+  color: #ffffff;
+  text-align: center;
+  font-size: clamp(1.8rem, 3vw, 2.8rem);
+  line-height: 1.05;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+.case-title {
+  max-width: 820px;
+  font-size: clamp(2.4rem, 5vw, 3.8rem);
+  line-height: 1.02;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  margin: 0 auto 38px;
+  color: #0f172a;
+  text-align: center;
+}
+
+.case-intro {
+  max-width: 860px;
+  margin: 0 auto 52px;
+}
+
+.project-meta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 72px;
+  text-align: left;
+}
+
+.meta-column {
+  display: flex;
+  flex-direction: column;
+  gap: 42px;
+  justify-content: space-between;
+}
+
+.meta-label {
+  font-size: 1.05rem;
+  line-height: 1.2;
+  color: #0f172a;
+  font-weight: 800;
+}
+
+.meta-value {
+  font-size: 1rem;
+  line-height: 1.45;
+  color: #0f172a;
+}
+
+.overview h2,
+.case-section h2 {
+  font-size: 1.05rem;
+  margin: 0 0 12px;
+  color: #0f172a;
+}
+
+.overview h2 {
+  text-align: center;
+}
+
+.overview p,
+.case-section p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #0f172a;
+  margin: 0 0 16px;
+}
+
+.case-section {
+  max-width: 760px;
+  margin: 0 auto 46px;
+  text-align: left;
+}
+
+.case-image {
+  width: 92%;
+  height: auto;
+  display: block;
+  margin: 0 auto 18px;
+  border: 1px solid rgba(15,23,42,0.08);
+  box-shadow: 0 10px 30px rgba(15,23,42,0.08);
+  background: #fff;
+}
+
+.case-bullets {
+  max-width: 760px;
+  margin: 0 auto 24px;
+  padding-left: 22px;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #0f172a;
+}
+
+.case-bullets li {
+  margin-bottom: 12px;
+}
+
+.callout {
+  max-width: 760px;
+  margin: 0 auto 46px;
+  padding: 28px 32px;
+  background: #f8fafc;
+  border: 1px solid rgba(15,23,42,0.08);
+}
+
+.callout p {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: #0f172a;
+}
+
+@media (max-width: 760px) {
+  .page {
+    padding: 24px 24px 56px;
+  }
+
+  .project-meta {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .case-title {
+    margin-bottom: 30px;
+  }
+}
+</style>
+</head>
+<body>
+
+  <div class="site-header">
+    <div class="site-title">JUSTIN PALM</div>
+    <nav class="top-nav" aria-label="Primary navigation">
+      <div class="top-nav-row">
+        <a href="/" data-nav="home">Home</a>
+        <a href="/my-work/" data-nav="work" class="active">My Work</a>
+        <a href="/poems/" data-nav="resume">Resume</a>
+      </div>
+      <div class="top-nav-row">
+        <a href="/testimonials/" data-nav="testimonials">Testimonials</a>
+        <a href="/about/" data-nav="about">About</a>
+        <a href="/contact/" data-nav="contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+
+  <main class="page">
+
+    <a href="/work/content-design/" class="back-link">← Back to Content Design</a>
+
+    <section class="case-hero">
+      <h1 class="case-title">Redesigning the entire health coaching experience</h1>
+    </section>
+
+    <section class="case-intro" aria-label="Project details">
+      <aside class="project-meta">
+        <div class="meta-column">
+          <div class="meta-item">
+            <div class="meta-label">Industry</div>
+            <div class="meta-value">Health tech</div>
+          </div>
+
+          <div class="meta-item">
+            <div class="meta-label">Company</div>
+            <div class="meta-value">WebMD Health Services</div>
+          </div>
+
+          <div class="meta-item">
+            <div class="meta-label">Role</div>
+            <div class="meta-value">Content Designer</div>
+          </div>
+        </div>
+
+        <div class="meta-column">
+          <div class="meta-item">
+            <div class="meta-label">Year</div>
+            <div class="meta-value">2025</div>
+          </div>
+
+          <div class="meta-item">
+            <div class="meta-label">Company overview</div>
+            <div class="meta-value">Digital health and wellbeing platform that helps organizations support employee wellness, engagement, and healthy behavior change through coaching, programs, and personalized experiences.</div>
+          </div>
+
+          <div class="meta-item">
+            <div class="meta-label">Platform</div>
+            <div class="meta-value">Mobile and Desktop</div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+<img src="images/hero.jpg" class="hero-image" alt="Health coaching flow" />
+
+   <h2 class="section-heading">Overview</h2>
+<section class="case-section overview">
+  <p>The company’s health coaching product was a big revenue driver. But the UX, UI and copy had not been touched in a long time. Redesigning the entire end-to-end health coaching experience would make it easier for participants to connect with health coaches to make progress on their goals. And for the business, we could remove barriers to engagement and increase revenue.</p>
+
+  <p>I collaborated with the product designer, product manager, multiple engineers, coaching operations, the Director of Clinical Operations, UX manager, Senior Product Marketing Manager and customer support operations.</p>
+</section>
+
+<h2 class="section-heading">How health coaching works</h2>
+<section class="case-section">
+  <img src="images/coaching-1.jpg" class="hero-image" alt="Health coaching flow" />
+
+  <p>Clients of WebMD Health Services (employers, health plans, etc.) can purchase a variety of packages including coaching sessions, Coach Connect chat, classes, onsite coaching, etc.</p>
+
+  <ul class="case-bullets">
+    <li>Participants are then shown their options based on what their company offers.</li>
+    <li>We had to design for ALL use cases.</li>
+  </ul>
+</section>
+
+<h2 class="section-heading">Challenges</h2>
+<section class="case-section">
+  <ul class="case-bullets">
+    <li>In the past, changes in the coaching experience had led to drops in revenue. We had to make sure our redesign increased conversions instead of decreased metrics.</li>
+    <li>Coaching involved tentacles that spread into a ton of different areas of the business and platform</li>
+    <li>The scope included coaching scheduling, classes, emails and comms, hardcopy letters, client customization, FAQs, onsite coaching vs. virtual, and more!</li>
+<img src="images/coaching-2.jpg" class="hero-image" alt="Health coaching flow" />
+  <p>This is an example of the flows related to just a participant’s first call</p>
+  </ul>
+</section>
+
+<h2 class="section-heading">What I did</h2>
+<section class="case-section">
+  <ul class="case-bullets">
+    <li>My approach to something this complex is to first understand how the product works. Once I become a subject matter expert, I can then make the value props and overall flow much more clear for users.</li>
+    <li>I always approach new projects with a curiosity-first mindset. Asking questions and getting to the why behind things.</li>
+    <li>I wanted participants to understand exactly how they could connect and get value out of working with a coach. I also think deeply about how to reduce complexity (reduce clicks, cut copy, etc.).</li>
+<img src="images/coaching-3.jpg" class="hero-image" alt="Health coaching flow" />
+  <p>Making the coaching lobby more clear to users was a big goal. User testing and internal research showed that many participants didn’t know what they could do on the coaching homepage and what the different sections were. This led to low engagement and low signups.</p>
+  </ul>
+</section>
+
+    <section class="case-section">
+      <img src="images/coaching-5.jpg" class="case-image" alt="Classes" />
+      <p>External and internal user testing showed the name Group Coaching Classes almost made it sound like a group therapy session. Yet these were simply educational classes that coaches taught on a variety of topics. So I renamed the section to Classes and made it more clear what users were signing up for.</p>
+    </section>
+
+  <section class="case-section">
+      <img src="images/coaching-6.jpg" class="case-image" alt="Loading state" />
+      <p>This is a new loading state. Most of the copy on the platform was very cold and clinical. Warming up the copy and making it more friendly was low-hanging fruit but still important!
+</p>
+    </section>
+
+<h2 class="section-heading">Making it easy to call in</h2>
+<section class="case-section">
+  <ul class="case-bullets">
+    <li>We discovered that participants can call any time and don’t have to schedule. It’s a win-win since the business makes money on these call-ins and the user gets support right away! 
+</li>
+    <li>But the lobby and flow didn’t make this very clear. So we made an overarching goal to make it a lot clearer to users that they can call and when.</li>
+    <li>The goal? Make it super obvious that users could call in.</li>
+  </ul>
+</section>
+
+<section class="case-section">
+      <img src="images/coaching-7.jpg" class="case-image" alt="Business hours" />
+      <p>We moved the phone number in the main lobby text under the header to make it jump out more.</p>
+    </section>
+
+<section class="case-section">
+      <img src="images/coaching-4.jpg" class="case-image" alt="Business hours" />
+      <p>I researched best practices for listing business hours on similar websites and platforms and user tested to come up with the new version. I wanted to make it crystal clear that coaches were available now for users to call in. I worked with engineers to dynamically highlight the day of the week for the user and added new content design standards to our style guide for how we show dates and times.</p>
+    </section>
+
+<section class="case-section">
+      <img src="images/coaching-8.jpg" class="case-image" alt="Scheduler" />
+      <p>This is a before and after of the scheduler. Lots of work went into making this more clear, visually appealing and user friendly.</p>
+    </section>
+
+    <section class="case-section">
+      <img src="images/coaching-9.jpg" class="case-image" alt="New error message with dropdown guidance" />
+      <p>Once they scheduled their call, we celebrated with them! Another example of problem solving is when we pinpointed an issue where users weren’t answering when coaches called because it showed up looking like spam. Adding the number in the submission confirmation modal and telling them “watch out for this so you don’t miss it” prepped the user and led to more pick-ups.</p>
+    </section>
+
+    <section class="case-section">
+      <img src="images/coaching-10.jpg" class="case-image" alt="New error message with dropdown guidance" />
+      <p>The final redesigned scheduler form. Changing the bottom right button text to “Let’s do it!” to add a bit more excitement and to meet the user where they are emotionally.</p>
+    </section>
+
+  <section class="case-section">
+      <img src="images/coaching-11.jpg" class="case-image" alt="New error message with dropdown guidance" />
+      <p>For clients with coaching chat sessions turned on, we empowered participants with convenient ways to get support “on their schedule.”</p>
+    </section>
+
+ <section class="case-section">
+      <img src="images/coaching-12.jpg" class="case-image" alt="New error message with dropdown guidance" />
+      <p>Clear headline and related Call to Action card in the Lobby. Clear value props, “free,” “easy” and “confidential.” Phone number prominent. I also worked with the designer to make illustrations more colorful and appealing (a lot of user feedback showed our platform was too white)</p>
+    </section>
+
+<section class="case-section">
+      <img src="images/coaching-13.jpg" class="case-image" alt="New error message with dropdown guidance" />
+      <p>We added new cards in the Lobby to make it very clear that users had a call scheduled, and how to cancel or reschedule, etc.</p>
+    </section>
+
+
+<h2 class="section-heading">Results</h2>
+<section class="case-section">
+<img src="images/coaching-14.jpg" class="hero-image" alt="Health coaching flow" />  
+<ul class="case-bullets">
+<p>After the launch of the new flow, we saw great user and business results.</p>
+    <li>37% increase in total visits to the Coaching homepage YOY</li>
+    <li>56% YOY increase in Coaching Class sign-ups, a big revenue driver</li>
+    <li>Brought reading level down from College to 7th grade</li>
+    <li>Increased conversion rate for coaching flow by 16.5%
+</li>
+  </ul>
+</section>
+
+  </main>
+
+</body>
+</html>

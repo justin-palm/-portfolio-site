@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Building “Spark,” WebMD Health Service’s first AI chatbot — Justin Palm</title>
+  <link rel="stylesheet" href="/shared/styles.css" />
+
+  <style>
+.page {
+  padding: 0 48px 72px;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.back-link {
+  margin-top: 36px;
+  margin-left: auto;
+  margin-right: auto;
+  display: inline-block;
+  margin-bottom: 42px;
+  font-size: 0.85rem;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.back-link:hover {
+  color: #0f172a;
+}
+
+.hero-image {
+  width: 100%;
+  max-width: 1100px;
+  height: auto;
+  max-height: 520px;
+  object-fit: contain;
+  display: block;
+  margin: 32px auto 24px;
+  border-radius: 14px;
+  border: 1px solid rgba(15,23,42,0.08);
+  box-shadow: 0 18px 50px rgba(15,23,42,0.12);
+  background: #f8fafc;
+}
+
+.section-heading {
+  max-width: 920px;
+  margin: 56px auto 28px;
+  padding: 26px 32px;
+  background: #0f172a;
+  color: #ffffff;
+  text-align: center;
+  font-size: clamp(1.8rem, 3vw, 2.8rem);
+  line-height: 1.05;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+.case-title {
+  max-width: 820px;
+  font-size: clamp(2.4rem, 5vw, 3.8rem);
+  line-height: 1.02;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  margin: 0 auto 38px;
+  color: #0f172a;
+  text-align: center;
+}
+
+.case-intro {
+  max-width: 860px;
+  margin: 0 auto 52px;
+}
+
+.project-meta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 72px;
+  text-align: left;
+}
+
+.meta-column {
+  display: flex;
+  flex-direction: column;
+  gap: 42px;
+  justify-content: space-between;
+}
+
+.meta-label {
+  font-size: 1.05rem;
+  line-height: 1.2;
+  color: #0f172a;
+  font-weight: 800;
+}
+
+.meta-value {
+  font-size: 1rem;
+  line-height: 1.45;
+  color: #0f172a;
+}
+
+.overview h2,
+.case-section h2 {
+  font-size: 1.05rem;
+  margin: 0 0 12px;
+  color: #0f172a;
+}
+
+.overview h2 {
+  text-align: center;
+}
+
+.overview p,
+.case-section p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #0f172a;
+  margin: 0 0 16px;
+}
+
+.case-section {
+  max-width: 760px;
+  margin: 0 auto 46px;
+  text-align: left;
+}
+
+.case-image {
+  width: 92%;
+  height: auto;
+  display: block;
+  margin: 0 auto 18px;
+  border: 1px solid rgba(15,23,42,0.08);
+  box-shadow: 0 10px 30px rgba(15,23,42,0.08);
+  background: #fff;
+}
+
+.case-bullets {
+  max-width: 760px;
+  margin: 0 auto 24px;
+  padding-left: 22px;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #0f172a;
+}
+
+.case-bullets li {
+  margin-bottom: 12px;
+}
+
+.callout {
+  max-width: 760px;
+  margin: 0 auto 46px;
+  padding: 28px 32px;
+  background: #f8fafc;
+  border: 1px solid rgba(15,23,42,0.08);
+}
+
+.callout p {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: #0f172a;
+}
+
+@media (max-width: 760px) {
+  .page {
+    padding: 24px 24px 56px;
+  }
+
+  .project-meta {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .case-title {
+    margin-bottom: 30px;
+  }
+}
+</style>
+</head>
+<body>
+
+  <div class="site-header">
+    <div class="site-title">JUSTIN PALM</div>
+    <nav class="top-nav" aria-label="Primary navigation">
+      <div class="top-nav-row">
+        <a href="/" data-nav="home">Home</a>
+        <a href="/my-work/" data-nav="work" class="active">My Work</a>
+        <a href="/poems/" data-nav="resume">Resume</a>
+      </div>
+      <div class="top-nav-row">
+        <a href="/testimonials/" data-nav="testimonials">Testimonials</a>
+        <a href="/about/" data-nav="about">About</a>
+        <a href="/contact/" data-nav="contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+
+  <main class="page">
+
+    <a href="/work/ai-and-conversation-design/" class="back-link">← Back to AI and conversation design</a>
+
+    <section class="case-hero">
+      <h1 class="case-title">Building “Spark,” WebMD Health Service’s first AI chatbot</h1>
+    </section>
+
+  <section class="case-intro" aria-label="Project details">
+      <aside class="project-meta">
+        <div class="meta-column">
+          <div class="meta-item">
+            <div class="meta-label">Industry</div>
+            <div class="meta-value">Health tech</div>
+          </div>
+
+          <div class="meta-item">
+            <div class="meta-label">Company</div>
+            <div class="meta-value">WebMD Health Services</div>
+          </div>
+
+          <div class="meta-item">
+            <div class="meta-label">Role</div>
+            <div class="meta-value">Conversation Designer</div>
+          </div>
+        </div>
+
+        <div class="meta-column">
+          <div class="meta-item">
+            <div class="meta-label">Year</div>
+            <div class="meta-value">2025</div>
+          </div>
+
+          <div class="meta-item">
+            <div class="meta-label">Company overview</div>
+            <div class="meta-value">Digital health and wellbeing platform that helps organizations support employee wellness, engagement, and healthy behavior change through coaching, programs, and personalized experiences.</div>
+          </div>
+
+          <div class="meta-item">
+            <div class="meta-label">Platform</div>
+            <div class="meta-value">Mobile and Desktop</div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+<img src="images/spark-1.jpg" class="hero-image" alt="Spark" />
+
+    <h2 class="section-heading">Overview</h2>
+    <section class="case-section overview">
+      <p><strong>Business opportunity:</strong> Customer Support was overwhelmed with the number of tickets being opened for every little thing. Clients were unhappy because participants were having simple issues that took a long time to be addressed.</p>
+
+      <p><strong>User opportunity:</strong> Participants didn’t have an easy way to get fast support for basic things on the platform. Led to frustration and low engagement. An AI bot could give them instant self-service, reducing tickets and calls, and making it easier to open a ticket as well. Spark also prioritized and routed tickets based on urgency and importance.
+</p>
+
+      <p><strong>My role:</strong> As the Conversation Designer, I was in charge of building out the conversation flows, helping with the overall design, look and feel of the AI bot, naming it, and the testing and launch.</p>
+
+      <p>I collaborated with the product manager, product designer, UX manager, Director of Operational Efficiency, UX Researcher, Senior Director of Customer Service, Senior Product Marketing Manager, and more!</p> 
+      <p>We started research and discovery in January 2025 and successfully launched on time in July 2025.</p>
+
+</section>
+
+    <h2 class="section-heading">Discovery and research</h2>
+    <section class="case-section">
+      <p>The first thing I do when starting a new project is actually make sure there is a Slack/Ring/Teams group with the right people in it. I find that we can build things much faster and with greater efficiency if the right people get together sooner rather than later. In this case, there wasn’t chat groups. So I made a few chat groups so the right people could all be “in the same room.”</p>
+
+<p>Another thing I do early on is find out what success looks like and gather the metrics and outcomes we want. These were some of the main business metrics we wanted to impact with Spark within Customer Support:</p> 
+      <ul class="case-bullets">
+<li>Total interactions trending down month over month</li> 
+<li>Call volume trending down month over month</li>
+<li>Increase in ratio of article views to tickets created (demonstrates ability to self-serve and obtain timely resolution without the added step of ticket escalation)</li>
+<li>User satisfaction regarding whether they got their task done or ended up frustrated</li>
+
+<img src="images/spark-2.jpg" class="hero-image" alt="Spark" />
+<img src="images/spark-5.jpg" class="hero-image" alt="Spark" />
+      <p>I worked with the product designer to wrap our minds around the project requirements in Figma and Figjams. Defining scope, filling in gaps that might still be missing and working together to split up the work.</p>
+
+<img src="images/spark-3.jpg" class="hero-image" alt="Spark" />
+      <p>I also took up the mantle of organizing all project documentation and files, to-do’s, etc. (*Blurred for sake of privacy)</p>
+      <p>Just a few of the initial questions that came up were:</p>
+<ul class="case-bullets">
+<li>Should we use the “generate variants” feature for answers or keep things more strict? (But then this feature was deprecated by Zendesk while building Spark!)</li>
+<li>Do we want it to summarize help articles or send them straight to the articles?</li>
+<li>Does “Spark - Virtual Assistant” make sense to people or does it need to be tied more directly to something like “WebMD Health Services Virtual Assistant”?</li>
+
+      <p>The team had a list of the top 10 intents (or issues) that most commonly led to customer support tickets being opened. This was our guiding star and we worked together to whittle these intents down into the ones that Spark could handle or ones that still needed a human agent. We also categorized them and I started building the conversation flows.</p>
+  
+</section>
+
+  <h2 class="section-heading">Content deliverables</h2>
+    <section class="case-section">
+<p>These were some of the main content deliverables I was responsible for:</p> 
+      <ul class="case-bullets">
+<li>Audits of good chat experiences</li> 
+<li>Multiple conversations mapped out and written in Zendesk tool</li>
+<li>An approved and user validated name for the chatbot</li>
+<li> A tone/voice that was best for the user (friendly, as human as possible)</li>
+</section>
+
+ <h2 class="section-heading">Challenges</h2>
+    <section class="case-section">
+<img src="images/spark-4.jpg" class="hero-image" alt="Spark" />
+<p>These were some of the challenges we faced:</p> 
+      <ul class="case-bullets">
+<li>Even though we were using Zendesk’s AI Agent platform (example pictured above), it was a 0-1 build for WebMD Health Services</li> 
+<li>Lack of knowledge on team of AI chatbots</li>
+<li>First time integrating Zendesk into WebMD</li> 
+<li>Skepticism among clients about AI (particularly about user health data, etc.)</li>
+<li>No plan in place to name it</li>
+<li>Pretty tight build and launch schedule</li>
+<li>Lots of complexity since the bot was for the entire book of business (with clients having multiple different packages)</li>
+</section>
+
+ <h2 class="section-heading">Content work</h2>
+    <section class="case-section">
+<img src="images/spark-6.jpg" class="hero-image" alt="Spark" />
+<p>I helped decide which logo style we would use for chatbot and ultimately landed on a bold recognizable blue W for WebMD</p> 
+
+<img src="images/spark-7.jpg" class="hero-image" alt="Spark" />
+<p>I dug into the latest user research, which showed that users had (1) uncertainty about how AI handles personal data and (2) fears of data exposure on the Internet. This research informed the approach I took to the content and terms we used in the chatbot. One of the big decisions early on was to limit the phrase “AI” due to the sensitive nature of the healthcare space.</p>  
+<p>Here was the rationale behind not using there term “AI” in participant-facing copy</p> 
+<ul class="case-bullets">
+<li>The first version of Spark for launch is simply a virtual assistant that can connect them to help center resources and summarize articles so they can get things done faster. There is no need to hype it for participants that it is a robust AI tool, especially when it comes to user research about personal data concerns.</li>
+<li>Some participants will be skeptical and negative toward AI, which could hurt adoption of this new tool</li> 
+<li>We can still use the term AI in B2B material and Spark is technically an AI Messaging Agent.</li> 
+
+<img src="images/spark-12.jpg" class="hero-image" alt="Spark" />
+<p>I also did an audit of chatbots across industries to get a sense of best practices and what made for a good user experience.</p> 
+
+<img src="images/spark-8.jpg" class="hero-image" alt="Spark" />
+<p>Another early decision was which tone and voice to use from Zendesk. After testing personalities, I landed on “friendly.” The rationale was…</p>
+ <ul class="case-bullets">
+<li>This persona was a good middle ground that comes across to users as professional but also warm</li> 
+<li>If we come across as too corporate, users will be turned off. On the other hand, if we are too casual, it could hurt the brand and ding the credibility where people lose trust in the bot.</li>
+<p>I also decided to turn emojis on in Spark since emojis are popular, widely used and friendly.</p>
+
+<img src="images/spark-13.jpg" class="hero-image" alt="Spark" />
+<p>A big part of our focus was making it easy but not too easy for users to open a ticket. I called this the “goldilocks zone.” 
+
+<p><strong>If we make it too hard,</strong> and also don’t make it clear that they can use the chatbot to open a ticket, it’s not a great user experience and is also not very transparent. Participants get frustrated when companies hide helpful features for the sake of their business goals. 
+
+<p><strong>If we make it too easy,</strong> it defeats the main purpose of the chatbot, to cut down on customer support tickets. 
+
+<p>After a lot of thought, research and testing, we landed on a solution that always made it clear up front that they could open a ticket and get help through the traditional channel. But I also designed the conversations to still default to trying to help them with suggestions and answers before opening a ticket.</p> 
+</section>
+
+<h2 class="section-heading">Naming process</h2>
+    <section class="case-section">
+<img src="images/spark-9.jpg" class="hero-image" alt="Spark" />
+<p>Another gap I filled on the team was coming up with a name for the new AI chatbot. Coming up with a fun and memorable name for a product or feature is a great way to increase usage and engagement. Yet it’s something I often find is overlooked at companies I work with.</p>
+
+<p>Naming Spark could be an entire case study by itself, but here are a few highlights of what I did.</p> 
+
+<img src="images/spark-10.jpg" class="hero-image" alt="Spark" />
+<p>I did an audit of chatbot names across industries. I also ran a couple namestorms, user tested top names and socialized the final name across stakeholders before getting final approval on my recommendation.</p> 
+</section>
+
+<h2 class="section-heading">Testing and launch</h2>
+    <section class="case-section">
+<p>There were some pretty big hurdles that came up right before launch.</p> 
+<p>1) A few weeks before launch, a new product manager came in due to restructuring. I brought him up to speed, pending issues, and where we were on track or off track.</p> 
+<p>2) We learned that a large number of clients were not going to turn Spark on when we launched. They were concerned about the AI risks. So I worked on an FAQs document to explain more clearly to skeptical clients what Spark was actually doing and how it did not have access to personal data, etc.</p> 
+<img src="images/spark-14.jpg" class="hero-image" alt="Spark" />
+<p>Once clients understood what Spark was in plain language FAQs, all but one of them was on board for the launch.</p> 
+
+<img src="images/spark-15.jpg" class="hero-image" alt="Spark" />
+<p>One thing that came up in testing was dealing with the “whack-a-mole” nature of AI where it kept adding stuff to conversation flows that I didn’t want in there. It kept adding the phrase “knowledge is power,” which is cheesy and has too much "reading rainbow" vibes. I hardcoded some of Spark’s responses to work around this issue.</p> 
+
+<p>I also created a giant testing spreadsheet in Google and helped find people in the company who could test Spark before launch to work out any bugs.</p> 
+
+<img src="images/spark-16.jpg" class="hero-image" alt="Spark" />
+<p>I also worked with a Marketing partner to help make a Spark launch video.</p> 
+ </section>
+
+<h2 class="section-heading">Results</h2>
+    <section class="case-section">
+<img src="images/spark-17.jpg" class="hero-image" alt="Spark" />
+<p>These are some examples of the final experience.</p> 
+<p>So much more could be said about the conversation flows themselves and all the other work that went into building and naming Spark. But we ended up launching on time and the company's first AI chatbot was a huge success for the business and users.</p> 
+ <ul class="case-bullets">
+<li>82% containment rate</li>
+<li>Saw a year-over-year reduction in call volume of more than 30%</li>
+<li>Reduction in total outreach to customer support of more than 44% (phone calls + contact us forms + Zendesk tickets)</li>
+<li>Participants no longer spending their time reaching out for help that can take a few days to solve. Able to self-serve immediately</li>
+<li>Big picture, customer support was now able to serve a much larger number of participants across book of business without having to hire more staff</li>
+ </section>
+
+  </main>
+
+</body>
+</html>

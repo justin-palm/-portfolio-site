@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>New onboarding flow for book of business — Justin Palm</title>
+  <link rel="stylesheet" href="/shared/styles.css" />
+
+  <style>
+.page {
+  padding: 0 48px 72px;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.back-link {
+  margin-top: 36px;
+  margin-left: auto;
+  margin-right: auto;
+  display: inline-block;
+  margin-bottom: 42px;
+  font-size: 0.85rem;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.back-link:hover {
+  color: #0f172a;
+}
+
+.hero-image {
+  width: 100%;
+  max-width: 1100px;
+  height: auto;
+  max-height: 520px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 48px;
+  border-radius: 14px;
+  border: 1px solid rgba(15,23,42,0.08);
+  box-shadow: 0 18px 50px rgba(15,23,42,0.12);
+  background: #f8fafc;
+}
+
+.section-heading {
+  max-width: 920px;
+  margin: 56px auto 28px;
+  padding: 26px 32px;
+  background: #0f172a;
+  color: #ffffff;
+  text-align: center;
+  font-size: clamp(1.8rem, 3vw, 2.8rem);
+  line-height: 1.05;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+.case-title {
+  max-width: 820px;
+  font-size: clamp(2.4rem, 5vw, 3.8rem);
+  line-height: 1.02;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  margin: 0 auto 38px;
+  color: #0f172a;
+  text-align: center;
+}
+
+.case-intro {
+  max-width: 860px;
+  margin: 0 auto 52px;
+}
+
+.project-meta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 72px;
+  text-align: left;
+}
+
+.meta-column {
+  display: flex;
+  flex-direction: column;
+  gap: 42px;
+  justify-content: space-between;
+}
+
+.meta-label {
+  font-size: 1.05rem;
+  line-height: 1.2;
+  color: #0f172a;
+  font-weight: 800;
+}
+
+.meta-value {
+  font-size: 1rem;
+  line-height: 1.45;
+  color: #0f172a;
+}
+
+.overview h2,
+.case-section h2 {
+  font-size: 1.05rem;
+  margin: 0 0 12px;
+  color: #0f172a;
+}
+
+.overview h2 {
+  text-align: center;
+}
+
+.overview p,
+.case-section p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #0f172a;
+  margin: 0 0 16px;
+}
+
+.case-section {
+  max-width: 760px;
+  margin: 0 auto 46px;
+  text-align: left;
+}
+
+.case-image {
+  width: 92%;
+  height: auto;
+  display: block;
+  margin: 0 auto 18px;
+  border: 1px solid rgba(15,23,42,0.08);
+  box-shadow: 0 10px 30px rgba(15,23,42,0.08);
+  background: #fff;
+}
+
+.case-bullets {
+  max-width: 760px;
+  margin: 0 auto 24px;
+  padding-left: 22px;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #0f172a;
+}
+
+.case-bullets li {
+  margin-bottom: 12px;
+}
+
+.callout {
+  max-width: 760px;
+  margin: 0 auto 46px;
+  padding: 28px 32px;
+  background: #f8fafc;
+  border: 1px solid rgba(15,23,42,0.08);
+}
+
+.callout p {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: #0f172a;
+}
+
+@media (max-width: 760px) {
+  .page {
+    padding: 24px 24px 56px;
+  }
+
+  .project-meta {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .case-title {
+    margin-bottom: 30px;
+  }
+}
+</style>
+</head>
+<body>
+
+  <div class="site-header">
+    <div class="site-title">JUSTIN PALM</div>
+    <nav class="top-nav" aria-label="Primary navigation">
+      <div class="top-nav-row">
+        <a href="/" data-nav="home">Home</a>
+        <a href="/my-work/" data-nav="work" class="active">My Work</a>
+        <a href="/resume/" data-nav="resume">Resume</a>
+      </div>
+      <div class="top-nav-row">
+        <a href="/testimonials/" data-nav="testimonials">Testimonials</a>
+        <a href="/about/" data-nav="about">About</a>
+        <a href="/contact/" data-nav="contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+
+  <main class="page">
+
+    <a href="/work/content-design/" class="back-link">← Back to Content Design</a>
+
+    <section class="case-hero">
+      <h1 class="case-title">New onboarding flow for book of business</h1>
+    </section>
+
+    <section class="case-intro" aria-label="Project details">
+      <aside class="project-meta">
+        <div class="meta-column">
+          <div class="meta-item">
+            <div class="meta-label">Industry</div>
+            <div class="meta-value">Health tech</div>
+          </div>
+
+          <div class="meta-item">
+            <div class="meta-label">Company</div>
+            <div class="meta-value">WebMD Health Services</div>
+          </div>
+
+          <div class="meta-item">
+            <div class="meta-label">Role</div>
+            <div class="meta-value">Content Designer</div>
+          </div>
+        </div>
+
+        <div class="meta-column">
+          <div class="meta-item">
+            <div class="meta-label">Year</div>
+            <div class="meta-value">2025</div>
+          </div>
+
+          <div class="meta-item">
+            <div class="meta-label">Company overview</div>
+            <div class="meta-value">Digital health and wellbeing platform that helps organizations support employee wellness, engagement, and healthy behavior change through coaching, programs, and personalized experiences.</div>
+          </div>
+
+          <div class="meta-item">
+            <div class="meta-label">Platform</div>
+            <div class="meta-value">Mobile and Desktop</div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+<img src="images/onboarding-hero.jpg" class="hero-image" alt="Onboarding flow" />
+
+   <h2 class="section-heading">Overview</h2>
+<section class="case-section">
+  <img src="images/overview.jpg" class="hero-image" alt="Onboarding flow" />
+<section class="case-section overview">
+  <p>The company had not touched the onboarding experience in a number of years and the old flow was hard for users to complete, didn’t have the right tone and voice, lacked engaging visuals and was not customizable for clients. I was the lead content designer working to update the experience and copy. The flow was used by millions of participants within hundreds of WHS clients. 
+</p>
+
+  <p>I collaborated with the product designer, product manager, multiple engineers and the UX manager.</p>
+</section>
+</section>
+
+<h2 class="section-heading">What I did</h2>
+<section class="case-section">
+  <img src="images/onboarding-1.jpg" class="hero-image" alt="Onboarding flow" />
+
+  <p>The old experience was built around desktop. But most users were onboarding on their phones. We designed around the mobile experience to bring it up to onboarding best practices and modern standards.</p>
+
+  <ul class="case-bullets">
+    <li>I user tested multiple versions of the initial screen and people liked the emoji and the exciting and encouraging copy the best.</li>
+    <li>I worked with the product designer to consolidate multiple of the old screens into just one screen with multiple easy-to-fill out fields.</li>
+  <li>I also added an expectation of how long onboarding will take. Giving a time estimation can invite more users to register to something when they know it won’t take that long.</li>
+  </ul>
+</section>
+
+<section class="case-section">
+<img src="images/onboarding-2.jpg" class="hero-image" alt="Onboarding flow" />
+
+  <p>I researched, wrote the script for and created a video showing participants how to get the most out of their platform and health benefits.</p>
+
+<ul class="case-bullets">
+    <li>I also worked with our video creation platform and engineering to personalize the video so it included the user’s actual well-being program name.</li>
+   <li>The video helps set expectations for users and gives them the value prop of why they should sign up.</li>
+ </ul>
+</section>
+
+<section class="case-section">
+<img src="images/name.jpg" class="hero-image" alt="Onboarding flow" />
+  <p>User testing showed people wanted simple questions to guide them through the onboarding flow.</p> 
+<ul class="case-bullets">
+    <li>I updated the copy to questions, which are always much easier for users to answer than a plain header statement.</li>
+<li>I also added a progress bar at the top so users can see where they were in the process.</li> 
+ <li>I added more clarity around their display name and how it would be shown.</li>
+ </ul>
+</section>
+
+<section class="case-section">
+<img src="images/avatar.jpg" class="hero-image" alt="Onboarding flow" />
+
+ <p>I worked with the designers and engineers to redesign and simplify the avatar profile section to make it more clear what their options were.</p>
+<ul class="case-bullets">
+    <li>User testing showed that the more people customized their health accounts, the more likely they would log back in and play health games, take their assessment, earn rewards, etc. So we added fun avatars during onboarding!</li>
+ </ul>
+</section>
+
+<section class="case-section">
+<img src="images/personalize.jpg" class="hero-image" alt="Onboarding flow" />
+ <p>Redesigned the “pick your interests” section and combined two screens into just one. Also added missing explainer text about picking at least two (this clarity was not in the original experience)</p> 
+</section>
+
+<section class="case-section">
+<img src="images/onboarding-4.jpg" class="hero-image" alt="Onboarding flow" />
+
+  <p>The rewritten experience made clear which steps they could skip but also what the value prop was. 
+And I worked with the product designer and engineers to dramatically improve the ease of connecting a device right from onboarding. I also added some excitement and encouragement at the end of the flow.</p>
+</section>
+
+<section class="case-section">
+<img src="images/connect.jpg" class="hero-image" alt="Onboarding flow" />
+
+  <p>Added color and visuals to this screen and the header in the form of a question performed the best in user testing.</p>
+</section>
+
+<section class="case-section">
+<img src="images/final.jpg" class="hero-image" alt="Onboarding flow" />
+
+  <p>The positive and encouraging tone in the copy along with colorful visuals at the end was another big improvement over the old version.</p>
+</section>
+
+
+<h2 class="section-heading">Results</h2>
+<section class="case-section">
+
+  <p>I didn’t have access to business metrics after the new onboarding flow launched across hundreds of clients, but early feedback I saw was extremely positive. Just adding the video alone was a massive improvement.</p>
+
+
+  </main>
+
+</body>
+</html>

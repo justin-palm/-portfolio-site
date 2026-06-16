@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Using AI to build a powerful system to organize creative work — Justin Palm</title>
+  <link rel="stylesheet" href="/shared/styles.css" />
+
+  <style>
+.page {
+  padding: 0 48px 72px;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.back-link {
+  margin-top: 36px;
+  margin-left: auto;
+  margin-right: auto;
+  display: inline-block;
+  margin-bottom: 42px;
+  font-size: 0.85rem;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.back-link:hover {
+  color: #0f172a;
+}
+
+.hero-image {
+  width: 100%;
+  max-width: 1100px;
+  height: auto;
+  max-height: 520px;
+  object-fit: contain;
+  display: block;
+  margin: 32px auto 24px;
+  border-radius: 14px;
+  border: 1px solid rgba(15,23,42,0.08);
+  box-shadow: 0 18px 50px rgba(15,23,42,0.12);
+  background: #f8fafc;
+}
+
+.section-heading {
+  max-width: 920px;
+  margin: 56px auto 28px;
+  padding: 26px 32px;
+  background: #0f172a;
+  color: #ffffff;
+  text-align: center;
+  font-size: clamp(1.8rem, 3vw, 2.8rem);
+  line-height: 1.05;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+.case-title {
+  max-width: 820px;
+  font-size: clamp(2.4rem, 5vw, 3.8rem);
+  line-height: 1.02;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  margin: 0 auto 38px;
+  color: #0f172a;
+  text-align: center;
+}
+
+.case-intro {
+  max-width: 860px;
+  margin: 0 auto 52px;
+}
+
+.project-meta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 72px;
+  text-align: left;
+}
+
+.meta-column {
+  display: flex;
+  flex-direction: column;
+  gap: 42px;
+  justify-content: space-between;
+}
+
+.meta-label {
+  font-size: 1.05rem;
+  line-height: 1.2;
+  color: #0f172a;
+  font-weight: 800;
+}
+
+.meta-value {
+  font-size: 1rem;
+  line-height: 1.45;
+  color: #0f172a;
+}
+
+.overview h2,
+.case-section h2 {
+  font-size: 1.05rem;
+  margin: 0 0 12px;
+  color: #0f172a;
+}
+
+.overview h2 {
+  text-align: center;
+}
+
+.overview p,
+.case-section p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #0f172a;
+  margin: 0 0 16px;
+}
+
+.case-section {
+  max-width: 760px;
+  margin: 0 auto 46px;
+  text-align: left;
+}
+
+.case-image {
+  width: 92%;
+  height: auto;
+  display: block;
+  margin: 0 auto 18px;
+  border: 1px solid rgba(15,23,42,0.08);
+  box-shadow: 0 10px 30px rgba(15,23,42,0.08);
+  background: #fff;
+}
+
+.case-bullets {
+  max-width: 760px;
+  margin: 0 auto 24px;
+  padding-left: 22px;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #0f172a;
+}
+
+.case-bullets li {
+  margin-bottom: 12px;
+}
+
+.callout {
+  max-width: 760px;
+  margin: 0 auto 46px;
+  padding: 28px 32px;
+  background: #f8fafc;
+  border: 1px solid rgba(15,23,42,0.08);
+}
+
+.callout p {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: #0f172a;
+}
+
+@media (max-width: 760px) {
+  .page {
+    padding: 24px 24px 56px;
+  }
+
+  .project-meta {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .case-title {
+    margin-bottom: 30px;
+  }
+}
+</style>
+</head>
+<body>
+
+  <div class="site-header">
+    <div class="site-title">JUSTIN PALM</div>
+    <nav class="top-nav" aria-label="Primary navigation">
+      <div class="top-nav-row">
+        <a href="/" data-nav="home">Home</a>
+        <a href="/my-work/" data-nav="work" class="active">My Work</a>
+        <a href="/poems/" data-nav="resume">Resume</a>
+      </div>
+      <div class="top-nav-row">
+        <a href="/testimonials/" data-nav="testimonials">Testimonials</a>
+        <a href="/about/" data-nav="about">About</a>
+        <a href="/contact/" data-nav="contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+
+  <main class="page">
+
+    <a href="/work/ai-and-conversation-design/" class="back-link">← Back to AI and conversation design</a>
+
+    <section class="case-hero">
+      <h1 class="case-title">Using AI to build a powerful system to organize creative work</h1>
+    </section>
+
+  <section class="case-intro" aria-label="Project details">
+      <aside class="project-meta">
+        <div class="meta-column">
+          <div class="meta-item">
+            <div class="meta-label">Industry</div>
+            <div class="meta-value">Art tech</div>
+          </div>
+
+          <div class="meta-item">
+            <div class="meta-label">Company</div>
+            <div class="meta-value">Justin Palm Studios</div>
+          </div>
+
+          <div class="meta-item">
+            <div class="meta-label">Role</div>
+            <div class="meta-value">Founder</div>
+          </div>
+        </div>
+
+        <div class="meta-column">
+          <div class="meta-item">
+            <div class="meta-label">Year</div>
+            <div class="meta-value">2026</div>
+          </div>
+
+          <div class="meta-item">
+            <div class="meta-label">Company overview</div>
+            <div class="meta-value">An independent art studio operating from a vault of over 1,000 pieces of art (music, poetry, writing, visual art)</div>
+          </div>
+
+          <div class="meta-item">
+            <div class="meta-label">Platform</div>
+            <div class="meta-value">Mobile and Desktop</div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+<img src="images/foundry-1.jpg" class="hero-image" alt="Foundry" />
+
+    <h2 class="section-heading">The problem</h2>
+    <section class="case-section overview">
+      <p>I started writing songs, poems, short stories, and more, when I was around 15 years old. Fast forward to today I have over 1,000 pieces of art. But it was never organized where I could find it quickly. And organization is a big part of successfully publishing work. If an artist isn’t organized, it becomes difficult and sometimes impossible to share and monetize their work.</p>
+<img src="images/foundry-2.jpg" class="hero-image" alt="Foundry" />
+
+ <p>I spent the last seven years experimenting with systems of organization for my art. Physical systems. Plastic filing cabinet tote things. Digital folders on my laptop. Physical files. Shoeboxes. Index card storage systems. I couldn’t crack the code! Until I started brainstorming with AI…</p>
+ </section>
+
+<h2 class="section-heading">The opportunity</h2>
+    <section class="case-section overview">
+<img src="images/foundry-3.jpg" class="hero-image" alt="Foundry" />
+ <p>Using AI as a brainstorming tool honestly unlocked a new system that now allows me to find any piece of art I’ve ever made in less than 10 seconds. I call it “The Foundry.” Combining a physical file system with a digital system, and unique codes for each piece of art, I now have a powerful organization system that will serve me for years and decades to come.</p>
+
+<img src="images/foundry-4.jpg" class="hero-image" alt="Foundry" />
+
+<p>
+  I can’t show the entire system here but if you’re an artist looking to take your work to the next level, it only costs $5 and is available
+  <a href="https://justinpalm.com/catalog/the-foundry-lite/" target="_blank" rel="noopener noreferrer">here</a>.
+</p>
+
+ </section>
+  </main>
+
+</body>
+</html>

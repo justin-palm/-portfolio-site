@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Onboarding Flow Redesign — Justin Palm</title>
+  <link rel="stylesheet" href="/shared/styles.css" />
+
+  <style>
+.page {
+  padding: 0 48px 72px;
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+
+
+.back-link {
+  margin-top: 36px;
+  margin-left: auto;
+  margin-right: auto;
+  display: inline-block;
+  margin-bottom: 42px;
+  font-size: 0.85rem;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.back-link:hover {
+  color: #0f172a;
+}
+
+.hero-image {
+  width: 100vw;
+  height: 46vh;
+  min-height: 320px;
+  object-fit: cover;
+  display: block;
+  margin-left: calc(50% - 50vw);
+  margin-bottom: 56px;
+  background: #f4f4f4;
+}
+
+.case-label {
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #0f172a;
+  margin-bottom: 18px;
+  font-weight: 700;
+}
+
+.case-title {
+  max-width: 760px;
+  font-size: clamp(2.4rem, 6vw, 4.4rem);
+  line-height: 1.02;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  margin: 0 auto 38px;
+  color: #0f172a;
+  text-align: center;
+}
+
+.case-intro {
+  max-width: 860px;
+  margin: 0 auto 52px;
+}
+
+.project-meta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 72px;
+  text-align: left;
+}
+
+.meta-column {
+  display: flex;
+  flex-direction: column;
+  gap: 42px;
+  justify-content: space-between;
+}
+
+.meta-item {
+  display: block;
+}
+
+.meta-label {
+  font-size: 1.05rem;
+  line-height: 1.2;
+  color: #0f172a;
+  font-weight: 800;
+}
+
+.meta-value {
+  font-size: 1rem;
+  line-height: 1.45;
+  color: #0f172a;
+}
+
+.company-logo {
+  max-width: 140px;
+  max-height: 48px;
+  object-fit: contain;
+  display: block;
+}
+
+.company-overview h2 {
+  font-size: 1.05rem;
+  line-height: 1.2;
+  margin: 0 0 22px;
+  color: #0f172a;
+}
+
+.company-overview p {
+  font-size: 1rem;
+  line-height: 1.55;
+  color: #0f172a;
+  margin: 0;
+}
+
+.overview h2,
+.case-section h2 {
+  font-size: 1.05rem;
+  margin: 0 0 12px;
+  color: #0f172a;
+}
+
+.overview h2 {
+  text-align: center;
+}
+
+.overview p,
+.case-section p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #0f172a;
+}
+
+.overview p,
+.case-section p {
+  margin: 0 0 16px;
+}
+
+
+.case-image {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  display: block;
+  border-radius: 2px;
+  background: #f4f4f4;
+  margin: 0 0 58px;
+}
+
+.case-section {
+  max-width: 760px;
+  margin: 0 auto 46px;
+  text-align: left;
+}
+
+.sample-work {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  margin-top: 18px;
+}
+
+.sample-box {
+  border-top: 2px solid #0f172a;
+  padding-top: 14px;
+}
+
+.sample-label {
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.sample-text {
+  font-size: 0.98rem;
+  line-height: 1.55;
+}
+
+
+
+@media (max-width: 760px) {
+  .page {
+    padding: 24px 24px 56px;
+  }
+
+  .case-intro,
+  .sample-work {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .case-title {
+    margin-bottom: 30px;
+  }
+
+  .case-bottom-nav {
+    flex-direction: column;
+  }
+}
+</style>
+</head>
+<body>
+
+  <div class="site-header">
+    <div class="site-title">JUSTIN PALM</div>
+    <nav class="top-nav" aria-label="Primary navigation">
+      <div class="top-nav-row">
+        <a href="/" data-nav="home">Home</a>
+        <a href="/my-work/" data-nav="work" class="active">My Work</a>
+        <a href="/poems/" data-nav="resume">Resume</a>
+      </div>
+      <div class="top-nav-row">
+        <a href="/testimonials/" data-nav="testimonials">Testimonials</a>
+        <a href="/about/" data-nav="about">About</a>
+        <a href="/contact/" data-nav="contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+
+  <main class="page">
+
+    <a href="/work/content-design/" class="back-link">← Back to Content Design</a>
+
+    <img src="/images/work-content-design.jpg" class="hero-image" alt="Case study hero image" />
+
+    <section class="case-hero">
+<h1 class="case-title">Onboarding flow redesign</h1>
+    </section>
+
+    <section class="case-intro" aria-label="Project details">
+      <aside class="project-meta">
+        <div class="meta-column">
+          <div class="meta-item">
+            <div class="meta-label">Industry</div>
+            <div class="meta-value">Health tech</div>
+          </div>
+
+          <div class="meta-item">
+            <div class="meta-label">Company</div>
+            <img src="/images/company-logo.png" class="company-logo" alt="WebMD Health Services logo" />
+            <div class="meta-value">WebMD Health Services</div>
+          </div>
+
+          <div class="meta-item">
+            <div class="meta-label">Role</div>
+            <div class="meta-value">UX Writer</div>
+          </div>
+        </div>
+
+        <div class="meta-column">
+          <div class="meta-item">
+            <div class="meta-label">Year</div>
+            <div class="meta-value">2025</div>
+          </div>
+
+          <div class="meta-item">
+            <div class="meta-label">Company overview</div>
+            <div class="meta-value">WebMD Health Services is a digital health platform supporting wellness, benefits, and member engagement experiences.</div>
+          </div>
+
+          <div class="meta-item">
+            <div class="meta-label">Platform</div>
+            <div class="meta-value">Desktop and mobile</div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="case-section overview">
+      <h2>Overview</h2>
+      <p>I rewrote and restructured an onboarding experience so users could understand what to do next, move through the product with less friction, and reach the value of the tool faster.</p>
+      <p>Users were entering the product without enough clarity about what the product did, what step they were on, and which action mattered most. The work focused on simplifying the sequence, improving screen-level messaging, and making the experience easier to complete.</p>
+    </section>
+
+    <section class="case-section">
+      <h2>Section 1 title</h2>
+      <p>Section 1 copy goes here. Use this space to describe the project phase, problem, decision, process, outcome, or story beat that matters most for this specific case study.</p>
+      <img src="/images/work-content-design.jpg" class="case-image" alt="Section 1 placeholder image" />
+    </section>
+
+    <section class="case-section">
+      <h2>Section 2 title</h2>
+      <p>Section 2 copy goes here. This section can become discovery, research, strategy, writing, design, production, rollout, metrics, lessons, or any project-specific heading.</p>
+      <img src="/images/work-content-design.jpg" class="case-image" alt="Section 2 placeholder image" />
+    </section>
+
+    <section class="case-section">
+      <h2>Section 3 title</h2>
+      <p>Section 3 copy goes here. Keep this flexible so different types of work can fit the same page structure without forcing every project into the same process language.</p>
+      <img src="/images/work-content-design.jpg" class="case-image" alt="Section 3 placeholder image" />
+    </section>
+
+    <section class="case-section">
+      <h2>Section 4 title</h2>
+      <p>Section 4 copy goes here. Use it for deeper explanation, screenshots, content samples, design decisions, technical constraints, or collaboration notes.</p>
+      <img src="/images/work-content-design.jpg" class="case-image" alt="Section 4 placeholder image" />
+    </section>
+
+    <section class="case-section">
+      <h2>Section 5 title</h2>
+      <p>Section 5 copy goes here. This can cover launch, results, system impact, business value, or what changed because of the work.</p>
+      <img src="/images/work-content-design.jpg" class="case-image" alt="Section 5 placeholder image" />
+    </section>
+
+    <section class="case-section">
+      <h2>Section 6 title</h2>
+      <p>Section 6 copy goes here. Use this as a final reflection, lessons learned, summary, or closing note that reinforces the value of the project.</p>
+      <img src="/images/work-content-design.jpg" class="case-image" alt="Section 6 placeholder image" />
+    </section>
+
+  </main>
+
+</body>
+</html>

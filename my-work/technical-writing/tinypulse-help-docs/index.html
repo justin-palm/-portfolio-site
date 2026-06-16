@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Updating TinyPulse help center documentation — Justin Palm</title>
+  <link rel="stylesheet" href="/shared/styles.css" />
+
+  <style>
+.page {
+  padding: 0 48px 72px;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.back-link {
+  margin-top: 36px;
+  margin-left: auto;
+  margin-right: auto;
+  display: inline-block;
+  margin-bottom: 42px;
+  font-size: 0.85rem;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.back-link:hover {
+  color: #0f172a;
+}
+
+.hero-image {
+  width: 100%;
+  max-width: 1100px;
+  height: auto;
+  max-height: 520px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 48px;
+  border-radius: 14px;
+  border: 1px solid rgba(15,23,42,0.08);
+  box-shadow: 0 18px 50px rgba(15,23,42,0.12);
+  background: #f8fafc;
+}
+
+.section-heading {
+  max-width: 920px;
+  margin: 56px auto 28px;
+  padding: 26px 32px;
+  background: #0f172a;
+  color: #ffffff;
+  text-align: center;
+  font-size: clamp(1.8rem, 3vw, 2.8rem);
+  line-height: 1.05;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+.case-label {
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #0f172a;
+  margin-bottom: 18px;
+  font-weight: 700;
+}
+
+.case-bullets {
+  max-width: 760px;
+  margin: 0 auto 24px;
+  padding-left: 22px;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #0f172a;
+}
+
+.case-bullets li {
+  margin-bottom: 12px;
+}
+
+.case-title {
+  max-width: 760px;
+  font-size: clamp(2.4rem, 5vw, 3.8rem);
+  line-height: 1.02;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  margin: 0 auto 38px;
+  color: #0f172a;
+  text-align: center;
+}
+
+.case-intro {
+  max-width: 860px;
+  margin: 0 auto 52px;
+}
+
+.project-meta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 72px;
+  text-align: left;
+}
+
+.meta-column {
+  display: flex;
+  flex-direction: column;
+  gap: 42px;
+  justify-content: space-between;
+}
+
+.meta-item {
+  display: block;
+}
+
+.meta-label {
+  font-size: 1.05rem;
+  line-height: 1.2;
+  color: #0f172a;
+  font-weight: 800;
+}
+
+.meta-value {
+  font-size: 1rem;
+  line-height: 1.45;
+  color: #0f172a;
+}
+
+.company-logo {
+  max-width: 140px;
+  max-height: 48px;
+  object-fit: contain;
+  display: block;
+}
+
+.company-overview h2 {
+  font-size: 1.05rem;
+  line-height: 1.2;
+  margin: 0 0 22px;
+  color: #0f172a;
+}
+
+.company-overview p {
+  font-size: 1rem;
+  line-height: 1.55;
+  color: #0f172a;
+  margin: 0;
+}
+
+.overview h2,
+.case-section h2 {
+  font-size: 1.05rem;
+  margin: 0 0 12px;
+  color: #0f172a;
+}
+
+.overview h2 {
+  text-align: center;
+}
+
+.overview p,
+.case-section p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #0f172a;
+}
+
+.overview p,
+.case-section p {
+  margin: 0 0 16px;
+}
+
+
+.case-image {
+  width: 92%;
+  height: auto;
+  display: block;
+  margin: 0 auto 18px;
+  border: 1px solid rgba(15,23,42,0.08);
+  box-shadow: 0 10px 30px rgba(15,23,42,0.08);
+  background: #fff;
+}
+
+.case-section {
+  max-width: 760px;
+  margin: 0 auto 46px;
+  text-align: left;
+}
+
+.sample-work {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  margin-top: 18px;
+}
+
+.sample-box {
+  border-top: 2px solid #0f172a;
+  padding-top: 14px;
+}
+
+.sample-label {
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.sample-text {
+  font-size: 0.98rem;
+  line-height: 1.55;
+}
+
+@media (max-width: 760px) {
+  .page {
+    padding: 24px 24px 56px;
+  }
+
+  .case-intro,
+  .sample-work {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .case-title {
+    margin-bottom: 30px;
+  }
+
+  .case-bottom-nav {
+    flex-direction: column;
+  }
+}
+</style>
+</head>
+<body>
+
+  <div class="site-header">
+    <div class="site-title">JUSTIN PALM</div>
+    <nav class="top-nav" aria-label="Primary navigation">
+      <div class="top-nav-row">
+        <a href="/" data-nav="home">Home</a>
+        <a href="/my-work/" data-nav="work" class="active">My Work</a>
+        <a href="/poems/" data-nav="resume">Resume</a>
+      </div>
+      <div class="top-nav-row">
+        <a href="/testimonials/" data-nav="testimonials">Testimonials</a>
+        <a href="/about/" data-nav="about">About</a>
+        <a href="/contact/" data-nav="contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+
+  <main class="page">
+
+    <a href="/work/content-design/" class="back-link">← Back to Technical Writing</a>
+
+    <section class="case-hero">
+<h1 class="case-title">Updating TinyPulse help center documentation</h1>
+    </section>
+
+    <section class="case-intro" aria-label="Project details">
+      <aside class="project-meta">
+        <div class="meta-column">
+          <div class="meta-item">
+            <div class="meta-label">Industry</div>
+            <div class="meta-value">Health tech</div>
+          </div>
+
+          <div class="meta-item">
+            <div class="meta-label">Company</div>
+            <div class="meta-value">WebMD Health Services</div>
+          </div>
+
+          <div class="meta-item">
+            <div class="meta-label">Role</div>
+            <div class="meta-value">Technical Writer</div>
+          </div>
+        </div>
+
+        <div class="meta-column">
+          <div class="meta-item">
+            <div class="meta-label">Year</div>
+            <div class="meta-value">2025</div>
+          </div>
+
+          <div class="meta-item">
+            <div class="meta-label">Company overview</div>
+            <div class="meta-value">Digital health and wellbeing platform that helps organizations support employee wellness, engagement, and healthy behavior change through coaching, programs, and personalized experiences.</div>
+          </div>
+
+          <div class="meta-item">
+            <div class="meta-label">Platform</div>
+            <div class="meta-value">Desktop and mobile</div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+ <img src="images/hero.jpg" class="hero-image" alt="Case study hero image" />
+
+<h2 class="section-heading">Overview</h2>
+    <section class="case-section overview">
+    
+  <p>I was the Technical Writer on a project to update TinyPulse help center documentation. TinyPulse was a company purchased by WebMD Health Services that helps companies measure workplace culture, gather anonymous employee insights, and improve retention and team performance.</p>
+
+<p>After a number of UI and UX updates to the TinyPulse platform, the help center documentation was out of date.</p>
+    
+</section>
+
+
+<h2 class="section-heading">What I did</h2>
+
+<section class="case-section">
+ <img src="images/getting-started.jpg" class="case-image" alt="Technical documentation updates" />
+
+  <ul class="case-bullets">
+    <li>I always start the discovery and research phase by gathering everything I can about the current condition of the articles and what we know so far. What does user research tell us about the article usage? How much updating will be needed for the articles?	</li>
+    <li>I gathered the top viewed articles and made a list of the main ones to focus on updating first. I also met with TinyPulse partners to make sure I understood who to talk to as I had technical questions.</li>
+    <li>I dug into the TinyPulse platform itself to study up on how the user experience worked.</li>
+  </ul>
+</section>
+
+<h2 class="section-heading">The work</h2>
+
+<section class="case-section">
+  <img src="images/spreadsheet.jpg" class="case-image" alt="Technical documentation updates" />
+  
+  <p>
+    I worked with my main TinyPulse partner to create a giant spreadsheet of all the articles, what was needed to update them, statuses, brand and editorial reviews and what was live versus in draft, etc. (This is just a blank spreadsheet since I don’t have the one I made but it was so beautiful. You would have loved it!)
+  </p>
+</section>
+
+<section class="case-section">
+  <img src="images/style-guide.jpg" class="case-image" alt="Technical documentation updates" />
+
+  <p>
+    I also found and studied the TinyPulse style guide and other resources to make sure the new help center articles had the right terms and language.
+  </p>
+</section>
+
+<section class="case-section">
+  <img src="images/audiences.jpg" class="case-image" alt="Technical documentation updates for Meta developer docs" />
+  <p>
+    After digging into the articles, I found that some articles were written to the wrong audience. For instance, articles in the “Getting started as an employee” had entire sections addressed to admins and how to use the admin view. I fixed all the articles so they addressed the right audiences and moved the sections around into the right articles.
+  </p>
+</section>
+
+<section class="case-section">
+  <img src="images/screenshots.jpg" class="case-image" alt="Technical documentation updates for Meta developer docs" />
+  <p>
+    I also found the screenshots (tons of them!) that were throughout the articles showing how to use the product were out of date. This wasn’t in scope so I worked with my partners to add this to the scope and make sure the screenshots were all updated.
+  </p>
+</section>
+
+<section class="case-section">
+  <img src="images/final-article.jpg" class="case-image" alt="Technical documentation updates for Meta developer docs" />
+  <p>
+    An example of one of the final articles rewritten. I don't have the before and after, but this updated version explained a major pain point in much more plain language. Users were worried about whether their survey responses were anonymous and this article was one of the more popular ones because of that.
+  </p>
+</section>
+ 
+<h2 class="section-heading">Business results</h2>
+<section class="case-section">
+<img src="images/results.jpg" class="case-image" alt="Technical documentation updates for Meta developer docs" />
+ <p>
+   The most popular articles were updated with all new accurate screenshots, terms, and plain language and detailed explanations of how to get the most out of the product from an employee or admin!
+  </p>
+</section>
+
+  </main>
+
+</body>
+</html>

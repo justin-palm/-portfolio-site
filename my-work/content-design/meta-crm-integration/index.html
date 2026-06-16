@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Redesigning a technical integration for new Meta AI ad product — Justin Palm</title>
+  <link rel="stylesheet" href="/shared/styles.css" />
+
+  <style>
+.page {
+  padding: 0 48px 72px;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.back-link {
+  margin-top: 36px;
+  margin-left: auto;
+  margin-right: auto;
+  display: inline-block;
+  margin-bottom: 42px;
+  font-size: 0.85rem;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.back-link:hover {
+  color: #0f172a;
+}
+
+.hero-image {
+  width: 100%;
+  max-width: 1100px;
+  height: auto;
+  max-height: 520px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 48px;
+  border-radius: 14px;
+  border: 1px solid rgba(15,23,42,0.08);
+  box-shadow: 0 18px 50px rgba(15,23,42,0.12);
+  background: #f8fafc;
+}
+
+.section-heading {
+  max-width: 920px;
+  margin: 56px auto 28px;
+  padding: 26px 32px;
+  background: #0f172a;
+  color: #ffffff;
+  text-align: center;
+  font-size: clamp(1.8rem, 3vw, 2.8rem);
+  line-height: 1.05;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+.case-title {
+  max-width: 820px;
+  font-size: clamp(2.4rem, 5vw, 3.8rem);
+  line-height: 1.02;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  margin: 0 auto 38px;
+  color: #0f172a;
+  text-align: center;
+}
+
+.case-intro {
+  max-width: 860px;
+  margin: 0 auto 52px;
+}
+
+.project-meta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 72px;
+  text-align: left;
+}
+
+.meta-column {
+  display: flex;
+  flex-direction: column;
+  gap: 42px;
+  justify-content: space-between;
+}
+
+.meta-label {
+  font-size: 1.05rem;
+  line-height: 1.2;
+  color: #0f172a;
+  font-weight: 800;
+}
+
+.meta-value {
+  font-size: 1rem;
+  line-height: 1.45;
+  color: #0f172a;
+}
+
+.overview h2,
+.case-section h2 {
+  font-size: 1.05rem;
+  margin: 0 0 12px;
+  color: #0f172a;
+}
+
+.overview h2 {
+  text-align: center;
+}
+
+.overview p,
+.case-section p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #0f172a;
+  margin: 0 0 16px;
+}
+
+.case-section {
+  max-width: 760px;
+  margin: 0 auto 46px;
+  text-align: left;
+}
+
+.case-image {
+  width: 92%;
+  height: auto;
+  display: block;
+  margin: 0 auto 18px;
+  border: 1px solid rgba(15,23,42,0.08);
+  box-shadow: 0 10px 30px rgba(15,23,42,0.08);
+  background: #fff;
+}
+
+.case-bullets {
+  max-width: 760px;
+  margin: 0 auto 24px;
+  padding-left: 22px;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #0f172a;
+}
+
+.case-bullets li {
+  margin-bottom: 12px;
+}
+
+.callout {
+  max-width: 760px;
+  margin: 0 auto 46px;
+  padding: 28px 32px;
+  background: #f8fafc;
+  border: 1px solid rgba(15,23,42,0.08);
+}
+
+.callout p {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: #0f172a;
+}
+
+@media (max-width: 760px) {
+  .page {
+    padding: 24px 24px 56px;
+  }
+
+  .project-meta {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .case-title {
+    margin-bottom: 30px;
+  }
+}
+</style>
+</head>
+<body>
+
+  <div class="site-header">
+    <div class="site-title">JUSTIN PALM</div>
+    <nav class="top-nav" aria-label="Primary navigation">
+      <div class="top-nav-row">
+        <a href="/" data-nav="home">Home</a>
+        <a href="/my-work/" data-nav="work" class="active">My Work</a>
+        <a href="/poems/" data-nav="resume">Resume</a>
+      </div>
+      <div class="top-nav-row">
+        <a href="/testimonials/" data-nav="testimonials">Testimonials</a>
+        <a href="/about/" data-nav="about">About</a>
+        <a href="/contact/" data-nav="contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+
+  <main class="page">
+
+    <a href="/work/content-design/" class="back-link">← Back to Content Design</a>
+
+    <section class="case-hero">
+      <h1 class="case-title">Redesigning a technical integration for new Meta AI ad product</h1>
+    </section>
+
+    <section class="case-intro" aria-label="Project details">
+      <aside class="project-meta">
+        <div class="meta-column">
+          <div class="meta-item">
+            <div class="meta-label">Industry</div>
+            <div class="meta-value">Big tech</div>
+          </div>
+
+          <div class="meta-item">
+            <div class="meta-label">Company</div>
+            <div class="meta-value">Meta</div>
+          </div>
+
+          <div class="meta-item">
+            <div class="meta-label">Role</div>
+            <div class="meta-value">Content Designer</div>
+          </div>
+        </div>
+
+        <div class="meta-column">
+          <div class="meta-item">
+            <div class="meta-label">Year</div>
+            <div class="meta-value">2022</div>
+          </div>
+
+          <div class="meta-item">
+            <div class="meta-label">Company overview</div>
+            <div class="meta-value">Global technology company that builds social platforms, communication tools, and more.</div>
+          </div>
+
+          <div class="meta-item">
+            <div class="meta-label">Platform</div>
+            <div class="meta-value">Desktop</div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+<img src="images/hero.jpg" class="hero-image" alt="Meta Conversion Leads CRM integration onboarding flow" />
+
+    <h2 class="section-heading">Overview</h2>
+    <section class="case-section overview">
+      <p>I worked on a major redesign of Meta’s manual CRM integration flow for Conversion Leads, a Facebook ad product that helped advertisers improve lead quality by sending CRM data back to Meta.</p>
+
+      <p>The product had strong business potential, but the manual setup flow was too technical and difficult to complete. Only a small percentage of advertisers were finishing the integration, which meant many businesses were not getting the full value of the product.</p>
+
+      <p>My role was to make the experience clearer across the product flow, developer documentation, help content, error states, and supporting marketing materials.</p>
+
+      <p>Conversion Leads let advertisers improve ad performance by sharing CRM data back to Meta, so the system could optimize for people more likely to become qualified leads.</p>
+    </section>
+
+    <h2 class="section-heading">The problem</h2>
+    <section class="case-section">
+      <p>Advertisers could connect their CRM through a third-party integration or complete the manual setup themselves. The manual path was the hard path, and it was creating friction for advertisers and internal teams.</p>
+
+      <ul class="case-bullets">
+        <li>The integration flow was highly technical</li>
+        <li>The experience used confusing jargon and long noun strings</li>
+<li>Lack of context with me being new to the company/product</li>
+<li>User testing wasn’t in the timeline</li>
+        <li>Product, marketing, and documentation teams were not fully aligned on terminology</li>
+        <li>The team had an aggressive launch timeline</li>
+        <li>Sales teams were hesitant to push the product because the setup experience was hard to explain</li>
+      </ul>
+    </section>
+
+    <h2 class="section-heading">What I did</h2>
+    <section class="case-section">
+      <ul class="case-bullets">
+        <li>Updated and improved developer documentation so it matched the redesigned product experience.</li>
+        <li>Created and revised in-product guidance, then decided when short in-flow guidance was enough versus when to send users to longer external documentation.</li>
+        <li>Audited terminology across product, developer docs, help center content, and marketing materials.</li>
+        <li>Turned technical jargon into clearer, more actionable language for advertisers and developers.</li>
+        <li>Rewrote error messages so users could understand what went wrong and how to fix it.</li>
+        <li>Partnered with product, engineering, UXR, business solutions engineering, and editorial teams to get the content ready for launch.</li>
+      </ul>
+    </section>
+
+    <section class="case-section">
+      <img src="images/header-updated.jpg" class="case-image" alt="Updated onboarding header and setup options" />
+      <p>Updated header to a question to make it easier for users (marketers/devs). Header used to say “Conversion leads optimization integration.” Added user benefits to the options and more plain language. I dramatically cut copy on this page to limit the cognitive load when users were choosing their integration.</p>
+    </section>
+
+    <section class="case-section">
+      <img src="images/progress-tracker.jpg" class="case-image" alt="Simplified progress tracker content" />
+      <p>I also cut and clarified content in the progress tracker so users could better understand where they were in the process and what still needed to happen. I worked with the product designer to add colors (green, blue, gray) to make it super simple.</p>
+    </section>
+
+  <section class="case-section">
+      <img src="images/error.jpg" class="case-image" alt="Improved error state content" />
+      <p>I rewrote the error states to make the problem easier to understand and the next action easier to take.</p>
+    </section>
+
+    <section class="case-section">
+      <img src="images/error-2.jpg" class="case-image" alt="New error message with dropdown guidance" />
+      <p>The redesigned error message included more direct language and expandable guidance so users could see what they needed to do next.</p>
+    </section>
+
+    <section class="case-section">
+      <img src="images/guide.jpg" class="case-image" alt="Simplified instruction guide with external documentation links" />
+      <p>I also simplified an in-product instruction guide and added links to external documentation when the steps were too detailed for the product screen itself. The original in-product guide was 3x as long as this final example in terms of copy.</p>
+    </section>
+
+    <h2 class="section-heading">User testing win</h2>
+    <section class="case-section">
+      <p>User testing was not in the launch timeline but I felt like this flow was too important to ship without any testing. I leaned on relationships I had built with others and found key partners to push hard for a smaller, faster testing plan that we could fit in before launch.</p>
+  <up class="case-bullets">
+      <img src="images/11.jpg" class="case-image" alt="Simplified instruction guide with external documentation links" />
+        <li>User testing showed that people were confused about where they were in the process and what would happen next. I used clearer language and status messaging to explain the current state, including reassuring users when nothing was broken.</li>
+
+      <p</p>
+    </section>
+
+    <h2 class="section-heading">Business results</h2>
+    <section class="case-section">
+      <ul class="case-bullets">
+        <li>Helped make the manual CRM integration flow easier to understand and complete.</li>
+        <li>Improved alignment between product experience, developer documentation, help content, and marketing language.</li>
+        <li>Supported adoption of the Conversion Leads product by making setup guidance clearer for advertisers and developers.</li>
+        <li>After the redesign, the Conversion Leads product reached a $1 billion annual run rate for the first time.</li>
+      </ul>
+    </section>
+
+    <h2 class="section-heading">User results</h2>
+    <section class="case-section">
+      <ul class="case-bullets">
+        <li>Made a technical setup flow feel more understandable and less intimidating.</li>
+        <li>Helped advertisers choose the right integration path for their business.</li>
+        <li>Reduced confusion around status, next steps, and error recovery.</li>
+        <li>Gave developers clearer documentation when they needed deeper implementation details.</li>
+        <li>Helped advertisers get more value from the product by making the setup process easier to follow.</li>
+      </ul>
+    </section>
+
+  </main>
+
+</body>
+</html>

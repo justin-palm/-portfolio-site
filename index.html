@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Justin Palm</title>
+  <link rel="stylesheet" href="shared/styles.css" />
+  
+  <style>
+.page {
+  padding: 20px 32px 60px;
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 760px;
+  margin: 0 auto; /* reduced top space */
+}
+
+.hero-image {
+  width: 220px; /* smaller */
+  height: auto;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  margin: 0 auto 18px; /* tighter spacing */
+  border-radius: 12px;
+  border: 1px solid rgba(15,23,42,0.06); /* lighter border */
+  filter: none; /* ensure no filter */
+}
+
+.hero h1 {
+  margin: 0 0 10px; /* tighter */
+  font-size: clamp(2rem, 5vw, 4.25rem);
+  line-height: 0.95;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+
+.hero-copy {
+  max-width: 620px;
+  margin: 0 auto 20px;
+  font-size: 1.25rem; /* larger */
+  line-height: 1.45;
+  font-weight: 500; /* stronger */
+  color: #0f172a; /* darker for hierarchy */
+}
+
+.hero-button {
+  display: inline-block;
+  padding: 12px 18px;
+  border: 1px solid rgba(15,23,42,0.12);
+  border-radius: 999px;
+  color: #0f172a;
+  background: #cfefff;
+  text-decoration: none;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.hero-button:hover {
+  opacity: 0.75;
+}
+
+@media (max-width: 480px) {
+  .page {
+    padding: 36px 20px 52px;
+  }
+
+  .hero {
+    margin-top: 40px;
+  }
+}
+</style>
+</head>
+<body>
+
+
+  <main class="page">
+
+    
+
+    <div class="site-header">
+      <div class="site-title">JUSTIN PALM</div>
+      <nav class="top-nav" aria-label="Primary navigation">
+        <div class="top-nav-row">
+          <a href="/" data-nav="home" class="active">Home</a>
+          <a href="/my-work/" data-nav="music">My Work</a>
+	  <a href="/justin-palm-resume.pdf" data-nav="resume" download>Resume</a>
+        </div>
+        <div class="top-nav-row">
+	  <a href="/testimonials/" data-nav="testimonials">Testimonials</a>
+          <a href="/about/" data-nav="about">About</a>
+        <a href="/contact/" data-nav="contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+
+    <section class="hero">
+      <img src="/images/hero-image.jpg" alt="Justin Palm portfolio hero image" class="hero-image" />
+      <h1>Hi. I’m Justin!</h1>
+      <p class="hero-copy">
+        I help companies turn complex content, marketing and systems into clear, user-friendly experiences.
+      </p>
+      <ul style="max-width:620px; margin:0 auto 24px; text-align:left; line-height:1.5;">
+        <li>7+ years writing across big tech, fintech, insurtech, health tech, art tech, and more.</li>
+        <li>Founder of Straight Edge Content Design and Host of the podcast “Killer UX Writing”</li>
+        <li>Open to freelance, contract and full-time roles</li>
+      </ul>
+      <a href="/my-work/" class="hero-button">View my work</a>
+    </section>
+
+
+
+    
+
+    <div style="margin-top:40px; font-size:0.85rem; color: var(--muted); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:4px;">
+      <span>© 2026 Justin Palm</span>
+    </div>
+
+  </main>
+
+  
+
+
+</body>
+</html>

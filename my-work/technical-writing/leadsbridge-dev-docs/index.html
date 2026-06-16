@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Adding a new third-party integration (LeadsBridge) to Facebook AI ad product — Justin Palm</title>
+  <link rel="stylesheet" href="/shared/styles.css" />
+
+  <style>
+.page {
+  padding: 0 48px 72px;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.back-link {
+  margin-top: 36px;
+  margin-left: auto;
+  margin-right: auto;
+  display: inline-block;
+  margin-bottom: 42px;
+  font-size: 0.85rem;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.back-link:hover {
+  color: #0f172a;
+}
+
+.hero-image {
+  width: 100%;
+  max-width: 1100px;
+  height: auto;
+  max-height: 520px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 48px;
+  border-radius: 14px;
+  border: 1px solid rgba(15,23,42,0.08);
+  box-shadow: 0 18px 50px rgba(15,23,42,0.12);
+  background: #f8fafc;
+}
+
+.section-heading {
+  max-width: 920px;
+  margin: 56px auto 28px;
+  padding: 26px 32px;
+  background: #0f172a;
+  color: #ffffff;
+  text-align: center;
+  font-size: clamp(1.8rem, 3vw, 2.8rem);
+  line-height: 1.05;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+.case-label {
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #0f172a;
+  margin-bottom: 18px;
+  font-weight: 700;
+}
+
+.case-bullets {
+  max-width: 760px;
+  margin: 0 auto 24px;
+  padding-left: 22px;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #0f172a;
+}
+
+.case-bullets li {
+  margin-bottom: 12px;
+}
+
+.case-title {
+  max-width: 760px;
+  font-size: clamp(2.4rem, 5vw, 3.8rem);
+  line-height: 1.02;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  margin: 0 auto 38px;
+  color: #0f172a;
+  text-align: center;
+}
+
+.case-intro {
+  max-width: 860px;
+  margin: 0 auto 52px;
+}
+
+.project-meta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 72px;
+  text-align: left;
+}
+
+.meta-column {
+  display: flex;
+  flex-direction: column;
+  gap: 42px;
+  justify-content: space-between;
+}
+
+.meta-item {
+  display: block;
+}
+
+.meta-label {
+  font-size: 1.05rem;
+  line-height: 1.2;
+  color: #0f172a;
+  font-weight: 800;
+}
+
+.meta-value {
+  font-size: 1rem;
+  line-height: 1.45;
+  color: #0f172a;
+}
+
+.company-logo {
+  max-width: 140px;
+  max-height: 48px;
+  object-fit: contain;
+  display: block;
+}
+
+.company-overview h2 {
+  font-size: 1.05rem;
+  line-height: 1.2;
+  margin: 0 0 22px;
+  color: #0f172a;
+}
+
+.company-overview p {
+  font-size: 1rem;
+  line-height: 1.55;
+  color: #0f172a;
+  margin: 0;
+}
+
+.overview h2,
+.case-section h2 {
+  font-size: 1.05rem;
+  margin: 0 0 12px;
+  color: #0f172a;
+}
+
+.overview h2 {
+  text-align: center;
+}
+
+.overview p,
+.case-section p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #0f172a;
+}
+
+.overview p,
+.case-section p {
+  margin: 0 0 16px;
+}
+
+
+.case-image {
+  width: 92%;
+  height: auto;
+  display: block;
+  margin: 0 auto 18px;
+  border: 1px solid rgba(15,23,42,0.08);
+  box-shadow: 0 10px 30px rgba(15,23,42,0.08);
+  background: #fff;
+}
+
+.case-section {
+  max-width: 760px;
+  margin: 0 auto 46px;
+  text-align: left;
+}
+
+.sample-work {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  margin-top: 18px;
+}
+
+.sample-box {
+  border-top: 2px solid #0f172a;
+  padding-top: 14px;
+}
+
+.sample-label {
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.sample-text {
+  font-size: 0.98rem;
+  line-height: 1.55;
+}
+
+
+
+@media (max-width: 760px) {
+  .page {
+    padding: 24px 24px 56px;
+  }
+
+  .case-intro,
+  .sample-work {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .case-title {
+    margin-bottom: 30px;
+  }
+
+  .case-bottom-nav {
+    flex-direction: column;
+  }
+}
+</style>
+</head>
+<body>
+
+  <div class="site-header">
+    <div class="site-title">JUSTIN PALM</div>
+    <nav class="top-nav" aria-label="Primary navigation">
+      <div class="top-nav-row">
+        <a href="/" data-nav="home">Home</a>
+        <a href="/my-work/" data-nav="work" class="active">My Work</a>
+        <a href="/poems/" data-nav="resume">Resume</a>
+      </div>
+      <div class="top-nav-row">
+        <a href="/testimonials/" data-nav="testimonials">Testimonials</a>
+        <a href="/about/" data-nav="about">About</a>
+        <a href="/contact/" data-nav="contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+
+  <main class="page">
+
+    <a href="/work/content-design/" class="back-link">← Back to Technical Writing</a>
+
+    <section class="case-hero">
+<h1 class="case-title">Adding a new third-party integration (LeadsBridge) to Facebook AI ad product</h1>
+    </section>
+
+    <section class="case-intro" aria-label="Project details">
+      <aside class="project-meta">
+        <div class="meta-column">
+          <div class="meta-item">
+            <div class="meta-label">Industry</div>
+            <div class="meta-value">Big tech</div>
+          </div>
+
+          <div class="meta-item">
+            <div class="meta-label">Company</div>
+            <div class="meta-value">Meta</div>
+          </div>
+
+          <div class="meta-item">
+            <div class="meta-label">Role</div>
+            <div class="meta-value">Technical Writer</div>
+          </div>
+        </div>
+
+        <div class="meta-column">
+          <div class="meta-item">
+            <div class="meta-label">Year</div>
+            <div class="meta-value">2022</div>
+          </div>
+
+          <div class="meta-item">
+            <div class="meta-label">Company overview</div>
+            <div class="meta-value">Global technology company that builds social platforms, communication tools, and more.</div>
+          </div>
+
+          <div class="meta-item">
+            <div class="meta-label">Platform</div>
+            <div class="meta-value">Desktop and mobile</div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+ <img src="images/hero.jpg" class="hero-image" alt="Case study hero image" />
+
+<h2 class="section-heading">Overview</h2>
+    <section class="case-section overview">
+     <img src="images/collab.jpg" class="case-image" alt="Leadsbridge collab" />
+
+  <p>As part of a major redesign of an AI ad product integration flow, we were also rolling out a new third-party integration with a company called LeadsBridge. The goal was to make it easier for developers to integrate with a new third-party connection. I collaborated with my Facebook product and marketing teams, along with the team at LeadsBridge, to update documentation and even marketing materials.</p>
+
+</section>
+
+<h2 class="section-heading">Challenges</h2>
+    <section class="case-section overview">
+
+ <ul class="case-bullets">
+    <li>When I dove into the documentation, I found there was very little alignment between LeadsBridge documentation and Facebook’s materials. Lots of inconsistencies in how things were explained and different terms used for the same thing.</li>
+    <li>Also had to be sensitive with this new relationship to not be too overbearing with LeadsBridge that we were going to come in and “fix everything” for them.</li>
+<li>After getting all the documentation updated, we also had to test the integration to get all the bugs out before launch. This also involved updating documentation with any changes needed.</li>
+<li>I had countless meetings with LeadsBridge to audit their material, review their own glossaries, compare them with what we were using at Meta, and discuss aligning terms.</li>
+  </ul>
+</section>
+
+<h2 class="section-heading">The work</h2>
+
+<section class="case-section overview">
+  <img src="images/leadsbridge-email.jpg" class="case-image" alt="Email" />
+
+  <p>Final Leadsbridge email I wrote to announce the new integration. Terms matched the in-product user flow as well as Meta’s developer documentation and marketing materials: “connect,” “quality,” “leads who are most likely to convert,” etc.</p>
+</section>
+
+<section class="case-section overview">
+  <img src="images/article.jpg" class="case-image" alt="Article" />
+
+  <p>I collaborated with some amazing partners at Leadsbridge to rewrite this article about the new integration, matching terms with Facebook’s language for a consistent user experience.</p>
+</section>
+ 
+<h2 class="section-heading">Results</h2>
+<section class="case-section">
+   <p>Everything launched on time and coincided perfectly with the launch of the new integration and the roll-out of Meta’s updated documentation. A super successful collaboration and project that ended with a plain and consistent documentation experience for users.</p>
+</section>
+
+  </main>
+
+</body>
+</html>
